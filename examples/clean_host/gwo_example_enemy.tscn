@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://examples/clean_host/gwo_example_enemy_script.gd" id="1"]
+[sub_resource type="CircleShape2D" id="Shape"]
+radius = 13.0
+[node name="Enemy" type="RigidBody2D"]
+collision_layer = 2
+collision_mask = 0
+gravity_scale = 0.0
+script = ExtResource("1")
+visual_path = NodePath("Polygon2D")
+label_offset = Vector2(-60, -45)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("Shape")
+[node name="Polygon2D" type="Polygon2D" parent="."]
+polygon = PackedVector2Array(-12,-12,16,0,-12,12)
+color = Color(1,1,1,1)

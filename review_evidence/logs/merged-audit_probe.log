@@ -1,0 +1,17 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[GWO Preset Rig] { "state": "READY", "error": "", "core_ready": true, "stopped": false, "spawn": { "state": "READY", "initial_spawned": 4, "initial_expected": 4, "live_count": 4 }, "damage_consumer_bound": true, "damage_binding_mode": "AMOUNT_CONSUMER", "damage_route": "INTERNAL_GATE", "require_damage_wiring": true, "invincibility_installed": true, "spawn_controller_installed": true, "automatic_contact": true }
+PASS: existing_host_example READY and four initial enemies
+PASS: existing_host_example registry 4
+PASS: existing_host_example gate ON preserves HP
+PASS: existing_host_example gate OFF invokes real HP callback
+PASS: existing_host_example true death removes registry and updates kills
+PASS: existing_host_example stop disables schedule
+[GWO Preset Rig] { "state": "READY", "error": "", "core_ready": true, "stopped": false, "spawn": { "state": "READY", "initial_spawned": 4, "initial_expected": 4, "live_count": 4 }, "damage_consumer_bound": true, "damage_binding_mode": "FIXED_HIT_EVENT", "damage_route": "INTERNAL_GATE", "require_damage_wiring": true, "invincibility_installed": true, "spawn_controller_installed": true, "automatic_contact": true }
+PASS: fixed_hit_host_example READY and four initial enemies
+PASS: fixed_hit_host_example registry 4
+PASS: fixed_hit_host_example gate ON preserves HP
+PASS: fixed_hit_host_example gate OFF invokes real HP callback
+PASS: fixed_hit_host_example true death removes registry and updates kills
+PASS: fixed_hit_host_example stop disables schedule
+AUDIT PROBE CHECKS=12 FAILURES=0

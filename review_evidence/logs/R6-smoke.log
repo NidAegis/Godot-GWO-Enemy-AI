@@ -1,0 +1,30 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: pack enemy scene
+PASS: configure
+PASS: manual round
+PASS: reject non-finite world position
+PASS: manual spawn at position
+PASS: manual position
+PASS: non-combat removal
+PASS: manual removal settled
+PASS: spawn 1
+PASS: spawn 2
+PASS: spawn 3
+PASS: spawn 4
+PASS: spawn 5
+PASS: cap rejects sixth
+PASS: N03 step
+PASS: N03 existing enemy unchanged
+PASS: core ranks
+PASS: Direct toggle
+PASS: N05 request
+PASS: N05 settle
+PASS: GWO toggle
+PASS: leader counts after trim
+PASS: gate readback ON (not collision test)
+PASS: gate readback OFF
+PASS: true death public wiring
+PASS: true death removed one enemy
+PASS: reset settled
+SMOKE FAILURES: 0

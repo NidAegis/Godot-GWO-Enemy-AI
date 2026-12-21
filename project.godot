@@ -1,0 +1,23 @@
+; Optional runnable clean-host example. Do not copy this over your own project.godot.
+config_version=5
+
+[application]
+config/name="Godot GWO Enemy AI - Review Demo"
+run/main_scene="res://examples/clean_host/gwo_example_main.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+
+[display]
+window/size/viewport_width=1800
+window/size/viewport_height=950
+window/size/window_width_override=1260
+window/size/window_height_override=665
+window/stretch/mode="canvas_items"
+
+[layer_names]
+2d_physics/layer_1="walls"
+2d_physics/layer_2="player"
+2d_physics/layer_3="enemies"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"

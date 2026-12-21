@@ -1,0 +1,8 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: default rank interval 5 seconds
+PASS: 0.5-second property value is unsupported by runtime readback
+PASS: 1.5-second property value is readable
+PASS: runtime setter rejects 2.5 seconds
+PASS: runtime setter accepts changed integer 2 seconds
+RANK INTERVAL DIAGNOSTIC FAILURES: 0

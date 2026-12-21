@@ -1,0 +1,40 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: original P26 callback takes precedence
+PASS: original P26 callback value preserved despite divergent sampler
+ERROR: GWO Defaults configure: Full wiring: explicit velocity callback must have zero arguments and return finite Vector2
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] _configuration_error (res://addons/gwo_ai_defaults/default_runtime.gd:72)
+       [1] configure_full (res://addons/gwo_ai_defaults/default_runtime.gd:86)
+       [2] _run (res://examples/full_wiring_test.gd:51)
+PASS: reject invalid explicit Area2D velocity
+PASS: rejected wiring cannot start
+PASS: clean Host full wiring
+PASS: prediction input
+PASS: Area2D without callback uses sampler
+PASS: no Host velocity implementation
+PASS: invincibility installed
+PASS: manual test round
+PASS: sample actual world displacement / delta
+PASS: teleport reset clears sample
+PASS: real Player movement produces positive sampled velocity
+PASS: spawn distant prediction consumer
+PASS: real enemy reads same nonzero sample
+PASS: Prediction ON consumes sampled velocity
+PASS: Prediction OFF request
+PASS: Prediction OFF consumes actual position
+PASS: restore Prediction ON
+PASS: start fresh collision round
+PASS: spawn overlapping player with immunity ON
+PASS: enemy receives shared sampler
+PASS: enemy consumes same velocity as report
+PASS: actual collision while ON leaves player alive
+PASS: real death handler reached guard
+PASS: reset clears enemies
+PASS: second manual round
+PASS: fresh collision with immunity OFF
+PASS: actual collision while OFF kills player
+PASS: OFF reached guard
+PASS: death stopped round
+FULL WIRING FAILURES: 0
