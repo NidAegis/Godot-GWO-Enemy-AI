@@ -1,0 +1,32 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://addons/gwo_host_presets/examples/existing_host.gd" id="1"]
+[ext_resource type="Script" path="res://addons/gwo_host_presets/examples/wall_arena_level.gd" id="2"]
+[ext_resource type="PackedScene" path="res://addons/gwo_host_presets/examples/existing_hero.tscn" id="3"]
+[ext_resource type="PackedScene" path="res://addons/gwo_host_presets/preset_rig.tscn" id="4"]
+
+[node name="ExistingGame" type="Node2D"]
+script = ExtResource("1")
+
+[node name="MyMap" type="Node2D" parent="."]
+script = ExtResource("2")
+
+[node name="Hero" parent="." instance=ExtResource("3")]
+position = Vector2(680, 400)
+
+[node name="AI" parent="." instance=ExtResource("4")]
+player_path = NodePath("../Hero")
+require_damage_wiring = true
+
+spawn_points = Array[Vector2]([Vector2(70, 70), Vector2(1085, 70), Vector2(70, 585), Vector2(1085, 585), Vector2(580, 70), Vector2(580, 585), Vector2(100, 330), Vector2(1060, 330)])
+navigation_probe = Vector2(680, 400)
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Status" type="Label" parent="HUD"]
+offset_left = 680.0
+offset_top = 30.0
+offset_right = 1118.0
+offset_bottom = 80.0
+horizontal_alignment = 2
+

@@ -1,0 +1,548 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://addons/gwo_ai_tools/gwo_runtime_panel.gd" id="1_toolkit"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.11, 0.23, 0.25, 0.95)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.62, 0.78, 0.79, 1)
+corner_radius_top_left = 9
+corner_radius_top_right = 9
+corner_radius_bottom_right = 9
+corner_radius_bottom_left = 9
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button"]
+bg_color = Color(0.09, 0.17, 0.19, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 14.0
+content_margin_top = 8.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hover"]
+bg_color = Color(0.16, 0.30, 0.33, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+content_margin_left = 14.0
+content_margin_top = 8.0
+content_margin_right = 14.0
+content_margin_bottom = 8.0
+
+[node name="GWORuntimePanel" type="CanvasLayer"]
+layer = 20
+script = ExtResource("1_toolkit")
+
+[node name="UI" type="Control" parent="."]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 550.0
+offset_bottom = 400.0
+mouse_filter = 2
+
+[node name="ExpandedPanel" type="PanelContainer" parent="UI"]
+offset_left = 1.0
+offset_right = 511.0
+offset_bottom = 450.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="MarginContainer" type="MarginContainer" parent="UI/ExpandedPanel"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="PanelColumn" type="VBoxContainer" parent="UI/ExpandedPanel/MarginContainer"]
+layout_mode = 2
+mouse_filter = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="FixedHeader" type="VBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/FixedHeader"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_font_sizes/font_size = 22
+text = "GWO Runtime Control Panel"
+
+[node name="CloseRow" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/FixedHeader"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="CloseButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/FixedHeader/CloseRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(190, 52)
+size_flags_horizontal = 0
+mouse_filter = 0
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+text = "Close"
+
+[node name="Separator" type="HSeparator" parent="UI/ExpandedPanel/MarginContainer/PanelColumn"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 1
+follow_focus = true
+
+[node name="Content" type="VBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="ShellNotice" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.82, 0.89, 0.89, 1)
+theme_override_font_sizes/font_size = 16
+text = "Host controls: F2-F7 / F10 / F11, Speed +/-"
+
+
+[node name="ModeControlRow" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="F2ModeButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/ModeControlRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+size_flags_horizontal = 3
+mouse_filter = 0
+clip_text = true
+disabled = true
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+text = "F2 Mode: Not connected"
+
+[node name="F3FormalButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/ModeControlRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+size_flags_horizontal = 3
+mouse_filter = 0
+clip_text = true
+disabled = true
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+text = "F3: Not connected"
+
+; P20-BATCH02: F4/F5/F6 real optional Host Consumer controls; no placeholder buttons.
+[node name="P20BehaviorRowA" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="F4OmegaSlotsButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P20BehaviorRowA"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+size_flags_horizontal = 3
+mouse_filter = 0
+focus_mode = 0
+clip_text = true
+disabled = true
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+tooltip_text = "F4 Omega Slots: controlled Host Omega fallback slot positioning (not GWO Core parameter). Physical F4 works with game-window focus."
+text = "F4 Omega Slots: N/A"
+
+[node name="F5SeparationButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P20BehaviorRowA"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+size_flags_horizontal = 3
+mouse_filter = 0
+focus_mode = 0
+clip_text = true
+disabled = true
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+tooltip_text = "F5 Separation: 80 px Host Enemy neighbor repulsion in GWO mode; physical F5 needs game-window focus."
+text = "F5 Separation: N/A"
+
+[node name="P20BehaviorRowB" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="F6PredictionButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P20BehaviorRowB"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+size_flags_horizontal = 3
+mouse_filter = 0
+focus_mode = 0
+clip_text = true
+disabled = true
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+tooltip_text = "F6 Prediction: Alpha leads actual Host Player velocity by 0.30 seconds in GWO mode, limited to 75 px; physical F6 needs game-window focus."
+text = "F6 Prediction: N/A"
+
+; P23-F7: replace the unused P20 row spacer with one opt-in visual button.
+[node name="F7SeparationVisualsButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P20BehaviorRowB"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+size_flags_horizontal = 3
+mouse_filter = 0
+focus_mode = 0
+clip_text = true
+disabled = true
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+tooltip_text = "F7 Separation Radius Visuals: pure white N02 reference circles; F5 behavior and F11 preview are independent. Physical F7 needs game-window focus."
+text = "F7 Separation Visuals: N/A"
+
+; P20: F10 and accepted F11 use matching two-column Host visual controls.
+[node name="F9ControlRow" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+; P20 Host-only rank labels. All rank values are read from the real Host
+; enemy's applied rank; F10 is not a GWO Core setting.
+[node name="F10DebugLabelsButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/F9ControlRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+size_flags_horizontal = 3
+mouse_filter = 0
+clip_text = true
+disabled = true
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+tooltip_text = "F10 Debug Labels: Host-only live applied-rank labels; does not claim ReferenceLeader action-state labels. Physical F10 works only while the game window receives the event."
+text = "F10: Not connected"
+
+[node name="F9SurroundGuideButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/F9ControlRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 44)
+size_flags_horizontal = 3
+mouse_filter = 0
+clip_text = true
+disabled = true
+theme_override_font_sizes/font_size = 16
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+tooltip_text = "F11 Surround Guide (Host Preview). Click or press physical F11 to toggle Host-owned visual-only guide. Illustrative 160 px, NOT an Omega or Separation radius."
+text = "F11 Surround Guide: N/A"
+
+[node name="MoveSpeedRow" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="SpeedLabel" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/MoveSpeedRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(182, 0)
+mouse_filter = 2
+theme_override_font_sizes/font_size = 17
+text = "Move Speed"
+
+[node name="MinusButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/MoveSpeedRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(44, 36)
+mouse_filter = 0
+disabled = true
+text = "-"
+
+[node name="SpeedValue" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/MoveSpeedRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_font_sizes/font_size = 17
+text = "Not connected"
+
+[node name="PlusButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/MoveSpeedRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(44, 36)
+mouse_filter = 0
+disabled = true
+text = "+"
+
+; P21-NUMERIC: five REAL optional +/- controls inside ScrollContent only.
+; Non-focusable +/- avoids retaining a focused F10/F11 SPACE ui_accept state.
+[node name="P21_OmegaSlotRadiusRow" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="SettingLabel" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_OmegaSlotRadiusRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(182, 0)
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Omega Slot Radius"
+
+[node name="MinusButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_OmegaSlotRadiusRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(44, 36)
+mouse_filter = 0
+focus_mode = 0
+disabled = true
+text = "-"
+
+[node name="SettingValue" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_OmegaSlotRadiusRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Not connected"
+
+[node name="PlusButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_OmegaSlotRadiusRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(44, 36)
+mouse_filter = 0
+focus_mode = 0
+disabled = true
+text = "+"
+
+[node name="P21_SeparationRadiusRow" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="SettingLabel" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_SeparationRadiusRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(182, 0)
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Separation Radius"
+
+[node name="MinusButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_SeparationRadiusRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(44, 36)
+mouse_filter = 0
+focus_mode = 0
+disabled = true
+text = "-"
+
+[node name="SettingValue" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_SeparationRadiusRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Not connected"
+
+[node name="PlusButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_SeparationRadiusRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(44, 36)
+mouse_filter = 0
+focus_mode = 0
+disabled = true
+text = "+"
+
+[node name="P21_EnemyStartDelayRow" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="SettingLabel" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_EnemyStartDelayRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(182, 0)
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Enemy Start Delay"
+
+[node name="MinusButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_EnemyStartDelayRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(44, 36)
+mouse_filter = 0
+focus_mode = 0
+disabled = true
+text = "-"
+
+[node name="SettingValue" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_EnemyStartDelayRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Not connected"
+
+[node name="PlusButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_EnemyStartDelayRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(44, 36)
+mouse_filter = 0
+focus_mode = 0
+disabled = true
+text = "+"
+
+[node name="P21_RankUpdateIntervalRow" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="SettingLabel" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_RankUpdateIntervalRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(182, 0)
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Rank Update Interval"
+
+[node name="MinusButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_RankUpdateIntervalRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(44, 36)
+mouse_filter = 0
+focus_mode = 0
+disabled = true
+text = "-"
+
+[node name="SettingValue" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_RankUpdateIntervalRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Not connected"
+
+[node name="PlusButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_RankUpdateIntervalRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(44, 36)
+mouse_filter = 0
+focus_mode = 0
+disabled = true
+text = "+"
+
+[node name="P21_MaxMobCountRow" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="SettingLabel" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_MaxMobCountRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(182, 0)
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Max Mob Count"
+
+[node name="MinusButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_MaxMobCountRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(44, 36)
+mouse_filter = 0
+focus_mode = 0
+disabled = true
+text = "-"
+
+[node name="SettingValue" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_MaxMobCountRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_font_sizes/font_size = 16
+text = "Not connected"
+
+[node name="PlusButton" type="Button" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/P21_MaxMobCountRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(44, 36)
+mouse_filter = 0
+focus_mode = 0
+disabled = true
+text = "+"
+
+[node name="SessionRow" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="SessionLabel" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/SessionRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(160, 0)
+mouse_filter = 2
+theme_override_font_sizes/font_size = 17
+text = "Session Runtime"
+
+[node name="SessionValue" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/SessionRow"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.82, 0.89, 0.89, 1)
+theme_override_font_sizes/font_size = 17
+text = "Not connected"
+
+[node name="ModeRow" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ModeLabel" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/ModeRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(160, 0)
+mouse_filter = 2
+theme_override_font_sizes/font_size = 17
+text = "Mode"
+
+[node name="ModeValue" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/ModeRow"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.82, 0.89, 0.89, 1)
+theme_override_font_sizes/font_size = 17
+text = "Not connected"
+
+[node name="MobRow" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="MobLabel" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/MobRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(170, 0)
+mouse_filter = 2
+theme_override_font_sizes/font_size = 17
+text = "Mobs Current"
+
+[node name="MobValue" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/MobRow"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.82, 0.89, 0.89, 1)
+theme_override_font_sizes/font_size = 17
+text = "Not connected"
+
+[node name="RanksRow" type="HBoxContainer" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="RanksLabel" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/RanksRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(170, 0)
+mouse_filter = 2
+theme_override_font_sizes/font_size = 17
+text = "Ranks A/B/D/O"
+
+[node name="RanksValue" type="Label" parent="UI/ExpandedPanel/MarginContainer/PanelColumn/ScrollContainer/Content/RanksRow"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.82, 0.89, 0.89, 1)
+theme_override_font_sizes/font_size = 17
+text = "Not connected"
+
+[node name="OpenButton" type="Button" parent="UI"]
+visible = false
+custom_minimum_size = Vector2(190, 52)
+offset_left = 15.0
+offset_top = -25.0
+offset_right = 205.0
+offset_bottom = 27.0
+mouse_filter = 0
+theme_override_font_sizes/font_size = 22
+theme_override_styles/normal = SubResource("StyleBoxFlat_button")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hover")
+text = "Open"

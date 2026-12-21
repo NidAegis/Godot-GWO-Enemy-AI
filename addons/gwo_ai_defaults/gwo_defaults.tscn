@@ -1,0 +1,72 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://addons/gwo_ai_defaults/default_runtime.gd" id="1_runtime"]
+[ext_resource type="Script" path="res://addons/gwo_ai_defaults/default_settings.gd" id="7_272bh"]
+[ext_resource type="Script" path="res://addons/gwo_ai/gwo_manager.gd" id="8_gwoaddonmanager"]
+[ext_resource type="Script" path="res://addons/gwo_ai/gwo_bridge.gd" id="9_gwobridge"]
+[ext_resource type="PackedScene" path="res://addons/gwo_ai_tools/gwo_runtime_panel.tscn" id="10_toolkit"]
+[ext_resource type="Script" path="res://addons/gwo_ai_gameplay_extensions/spawn_controller.gd" id="11_spawn"]
+[ext_resource type="Script" path="res://addons/gwo_ai_gameplay_extensions/invincibility/invincibility_controller.gd" id="12_inv"]
+
+[node name="GWODefaults" type="Node"]
+script = ExtResource("1_runtime")
+
+[node name="GWOManager" type="Node" parent="."]
+script = ExtResource("7_272bh")
+show_debug_label = false
+mob_move_speed = 1000.0
+surround_distance = 300.0
+max_mob_count = 10
+separation_strength = 5.0
+omega_slot_gwo_blend = 0.6
+
+[node name="GWOAddonManager" type="Node" parent="."]
+script = ExtResource("8_gwoaddonmanager")
+
+[node name="GWOBridge" type="Node" parent="."]
+script = ExtResource("9_gwobridge")
+
+[node name="GWORuntimePanel" parent="." instance=ExtResource("10_toolkit")]
+status_provider_path = NodePath("")
+
+[node name="SpawnController" type="Node" parent="."]
+script = ExtResource("11_spawn")
+
+[node name="InvincibilityController" type="Node" parent="."]
+script = ExtResource("12_inv")
+
+[node name="DemoOverlay" type="CanvasLayer" parent="."]
+layer = 12
+visible = false
+
+[node name="ModuleStatus" type="Label" parent="DemoOverlay"]
+offset_left = 22.0
+offset_top = 545.0
+offset_right = 530.0
+offset_bottom = 722.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 15
+text = "GWO Defaults / Awaiting Host wiring"
+
+[node name="InvincibilityButton" type="Button" parent="DemoOverlay"]
+offset_left = 22.0
+offset_top = 735.0
+offset_right = 510.0
+offset_bottom = 778.0
+text = "Invincibility: not connected"
+
+[node name="SpawnButton" type="Button" parent="DemoOverlay"]
+offset_left = 22.0
+offset_top = 791.0
+offset_right = 510.0
+offset_bottom = 834.0
+text = "Spawn Controller: not connected"
+
+[node name="DemoDisclaimer" type="Label" parent="DemoOverlay"]
+offset_left = 22.0
+offset_top = 850.0
+offset_right = 540.0
+offset_bottom = 913.0
+mouse_filter = 2
+text = "Default Host reference / runtime QA required"
+

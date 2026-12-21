@@ -1,0 +1,47 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://addons/gwo_host_presets/preset_rig.gd" id="1_rig"]
+
+[ext_resource type="Script" path="res://addons/gwo_host_presets/preset_spawner.gd" id="4_spawner"]
+[ext_resource type="Script" path="res://addons/gwo_ai/gwo_manager.gd" id="5_gwomgr"]
+[ext_resource type="Script" path="res://addons/gwo_ai/gwo_bridge.gd" id="6_gwobrg"]
+[ext_resource type="Script" path="res://addons/gwo_host_presets/preset_provider.gd" id="7_provider"]
+[ext_resource type="Script" path="res://addons/gwo_host_presets/preset_visuals.gd" id="8_visuals"]
+[ext_resource type="Script" path="res://addons/gwo_host_presets/preset_controls.gd" id="9_controls"]
+[ext_resource type="PackedScene" path="res://addons/gwo_ai_tools/gwo_runtime_panel.tscn" id="10_panel"]
+
+[ext_resource type="PackedScene" path="res://addons/gwo_host_presets/preset_enemy.tscn" id="12_enemy"]
+
+[ext_resource type="Script" path="res://addons/gwo_host_presets/preset_hit_gate.gd" id="13_gate"]
+
+[node name="GWORig" type="Node2D"]
+script = ExtResource("1_rig")
+
+[node name="Enemies" type="Node2D" parent="."]
+
+[node name="Spawner" type="Node" parent="."]
+script = ExtResource("4_spawner")
+auto_start = false
+enemy_scene = ExtResource("12_enemy")
+navigation_probe = Vector2(680, 400)
+
+[node name="GWOManager" type="Node" parent="."]
+script = ExtResource("5_gwomgr")
+
+[node name="GWOBridge" type="Node" parent="."]
+script = ExtResource("6_gwobrg")
+
+[node name="GWOHostProvider" type="Node" parent="."]
+script = ExtResource("7_provider")
+
+[node name="GWOHostVisuals" type="Node2D" parent="."]
+script = ExtResource("8_visuals")
+
+[node name="HostControls" type="CanvasLayer" parent="."]
+script = ExtResource("9_controls")
+
+[node name="GWORuntimePanel" parent="." instance=ExtResource("10_panel")]
+status_provider_path = NodePath("../GWOHostProvider")
+
+[node name="DamageGate" type="Node" parent="."]
+script = ExtResource("13_gate")

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://addons/gwo_host_presets/preset_rig.tscn" id="1_rig"]
+
+[node name="GWORigFull" instance=ExtResource("1_rig")]
+require_damage_wiring = true

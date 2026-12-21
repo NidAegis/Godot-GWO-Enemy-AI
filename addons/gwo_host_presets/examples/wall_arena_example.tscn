@@ -1,0 +1,77 @@
+[gd_scene load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://addons/gwo_host_presets/preset_arena.gd" id="1_main"]
+[ext_resource type="Script" path="res://addons/gwo_host_presets/examples/wall_arena_level.gd" id="2_level"]
+[ext_resource type="PackedScene" path="res://addons/gwo_host_presets/preset_player.tscn" id="3_player"]
+[ext_resource type="Script" path="res://addons/gwo_host_presets/preset_spawner.gd" id="4_spawner"]
+[ext_resource type="Script" path="res://addons/gwo_ai/gwo_manager.gd" id="5_gwomgr"]
+[ext_resource type="Script" path="res://addons/gwo_ai/gwo_bridge.gd" id="6_gwobrg"]
+[ext_resource type="Script" path="res://addons/gwo_host_presets/preset_provider.gd" id="7_provider"]
+[ext_resource type="Script" path="res://addons/gwo_host_presets/preset_visuals.gd" id="8_visuals"]
+[ext_resource type="Script" path="res://addons/gwo_host_presets/preset_controls.gd" id="9_controls"]
+[ext_resource type="PackedScene" path="res://addons/gwo_ai_tools/gwo_runtime_panel.tscn" id="10_panel"]
+[ext_resource type="Script" path="res://addons/gwo_host_presets/preset_health_hud.gd" id="11_health"]
+
+[ext_resource type="PackedScene" path="res://addons/gwo_host_presets/preset_enemy.tscn" id="12_enemy"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_main")
+
+[node name="Level" type="Node2D" parent="."]
+script = ExtResource("2_level")
+
+[node name="Enemies" type="Node2D" parent="."]
+
+[node name="Player" parent="." instance=ExtResource("3_player")]
+
+[node name="Spawner" type="Node" parent="."]
+script = ExtResource("4_spawner")
+enemy_scene = ExtResource("12_enemy")
+spawn_points = Array[Vector2]([Vector2(70, 70), Vector2(1085, 70), Vector2(70, 585), Vector2(1085, 585), Vector2(580, 70), Vector2(580, 585), Vector2(100, 330), Vector2(1060, 330)])
+navigation_probe = Vector2(680, 400)
+
+[node name="GWOManager" type="Node" parent="."]
+script = ExtResource("5_gwomgr")
+
+[node name="GWOBridge" type="Node" parent="."]
+script = ExtResource("6_gwobrg")
+
+[node name="GWOHostProvider" type="Node" parent="."]
+script = ExtResource("7_provider")
+
+[node name="GWOHostVisuals" type="Node2D" parent="."]
+script = ExtResource("8_visuals")
+
+[node name="HostControls" type="CanvasLayer" parent="."]
+script = ExtResource("9_controls")
+
+[node name="GWORuntimePanel" parent="." instance=ExtResource("10_panel")]
+status_provider_path = NodePath("../GWOHostProvider")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Status" type="Label" parent="HUD"]
+offset_left = 560.0
+offset_top = 30.0
+offset_right = 1118.0
+offset_bottom = 80.0
+theme_override_font_sizes/font_size = 16
+horizontal_alignment = 2
+
+[node name="Banner" type="Label" parent="HUD"]
+offset_left = 276.0
+offset_top = 250.0
+offset_right = 876.0
+offset_bottom = 400.0
+theme_override_font_sizes/font_size = 30
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Health" type="Control" parent="HUD"]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 860.0
+offset_top = 74.0
+offset_right = 1118.0
+offset_bottom = 112.0
+script = ExtResource("11_health")
