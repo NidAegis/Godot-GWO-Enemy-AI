@@ -1,0 +1,966 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+[GWO] rank_changed OpenFieldAdapter_38252054292: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_38252054292: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_38419826462: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_38252054292: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_38587598632: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_38252054292: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_38419826462: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_38587598632: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_38755370802: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_38419826462: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_38587598632: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_38755370802: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_38923142972: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_38419826462: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_39258687312: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_38755370802: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_39258687312: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_39426459482: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@46 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@48 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@52 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@54 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L01 Full GWO enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": true, "formal_manager": true, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@46 rank=Delta direct=false player=(680,400) pos=(734,439) requested=(740,407) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@48 rank=Alpha direct=false player=(680,400) pos=(674,405) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@52 rank=Omega direct=false player=(680,400) pos=(728,373) requested=(798,307) dist_req_to_player=150 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(765,214) age=0.2 weight=0.50 blended=true chosen=(798,307)
+[MVP_TRACE] @CharacterBody2D@54 rank=Beta direct=false player=(680,400) pos=(660,455) requested=(635,440) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@46 rank=Delta direct=false player=(680,400) pos=(617,396) requested=(626,426) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@48 rank=Alpha direct=false player=(680,400) pos=(680,406) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@52 rank=Omega direct=false player=(680,400) pos=(797,380) requested=(799,387) dist_req_to_player=120 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(768,375) age=0.4 weight=0.50 blended=true chosen=(799,387)
+[MVP_TRACE] @CharacterBody2D@54 rank=Beta direct=false player=(680,400) pos=(691,339) requested=(717,353) dist_req_to_player=60 branch=beta_orbit
+[GWO] rank_changed OpenFieldAdapter_38419826462: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_38755370802: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_39426459482: Beta -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@42 rank=Beta direct=false player=(680,400) pos=(713,453) requested=(684,460) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@46 rank=Omega direct=false player=(680,400) pos=(794,502) requested=(927,489) dist_req_to_player=263 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(1024,577) age=0.4 weight=0.50 blended=true chosen=(927,489)
+[MVP_TRACE] @CharacterBody2D@48 rank=Alpha direct=false player=(680,400) pos=(677,398) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@54 rank=Delta direct=false player=(680,400) pos=(735,426) requested=(740,396) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@42 rank=Beta direct=false player=(680,400) pos=(690,341) requested=(717,353) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@46 rank=Omega direct=false player=(680,400) pos=(855,411) requested=(757,406) dist_req_to_player=77 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(684,411) age=0.1 weight=0.50 blended=true chosen=(757,406)
+[MVP_TRACE] @CharacterBody2D@48 rank=Alpha direct=false player=(680,400) pos=(685,404) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@54 rank=Delta direct=false player=(680,400) pos=(627,359) requested=(621,391) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@42 rank=Beta direct=false player=(680,400) pos=(686,462) requested=(657,455) dist_req_to_player=60 branch=beta_orbit
+[GWO] rank_changed OpenFieldAdapter_38419826462: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_39426459482: Delta -> Beta
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@50 rank=Omega direct=false player=(680,400) pos=(660,470) requested=(661,458) dist_req_to_player=61 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(492,516) age=0.4 weight=0.50 blended=true chosen=(661,458)
+[COMPARE PASS] L01 seed=101
+[GWO] rank_changed OpenFieldAdapter_65515030294: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_65515030294: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_65682802464: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_65515030294: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_65850574635: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_65515030294: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_65682802464: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_65850574635: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_66018346805: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_65682802464: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_65850574635: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_66018346805: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_66186118975: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_65682802464: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_66521663315: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_66018346805: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_66521663315: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_66689435485: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@100 rank=Delta direct=true player=(680,400) pos=(110,390) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@102 rank=Alpha direct=true player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@106 rank=Omega direct=true player=(680,400) pos=(110,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@108 rank=Beta direct=true player=(680,400) pos=(150,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_INIT] PASS preset=L02 Direct enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "DIRECT", "formal_host": true, "formal_manager": true, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@100 rank=Delta direct=true player=(680,400) pos=(674,401) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@102 rank=Alpha direct=true player=(680,400) pos=(689,417) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@106 rank=Omega direct=true player=(680,400) pos=(677,383) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@108 rank=Beta direct=true player=(680,400) pos=(692,399) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@100 rank=Delta direct=true player=(680,400) pos=(672,403) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@102 rank=Alpha direct=true player=(680,400) pos=(698,419) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@106 rank=Omega direct=true player=(680,400) pos=(681,387) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@108 rank=Beta direct=true player=(680,400) pos=(690,402) requested=(680,400) dist_req_to_player=0 branch=direct
+[GWO] rank_changed OpenFieldAdapter_66018346805: Delta -> Alpha
+[GWO] rank_changed OpenFieldAdapter_66186118975: Alpha -> Omega
+[GWO] rank_changed OpenFieldAdapter_66521663315: Omega -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@98 rank=Omega direct=true player=(680,400) pos=(680,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@100 rank=Alpha direct=true player=(680,400) pos=(671,408) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@106 rank=Delta direct=true player=(680,400) pos=(680,392) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@108 rank=Beta direct=true player=(680,400) pos=(689,408) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@98 rank=Omega direct=true player=(680,400) pos=(681,425) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@100 rank=Alpha direct=true player=(680,400) pos=(671,411) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@106 rank=Delta direct=true player=(680,400) pos=(680,395) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@108 rank=Beta direct=true player=(680,400) pos=(689,410) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@98 rank=Omega direct=true player=(680,400) pos=(680,426) requested=(680,400) dist_req_to_player=0 branch=direct
+[GWO] rank_changed OpenFieldAdapter_66018346805: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_66521663315: Delta -> Alpha
+[GWO] rank_changed OpenFieldAdapter_66689435485: Beta -> Delta
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] Enemy rank=Omega direct=true player=(680,400) pos=(664,386) requested=(680,400) dist_req_to_player=0 branch=direct
+[COMPARE PASS] L02 seed=101
+[GWO] rank_changed OpenFieldAdapter_92778006299: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_92778006299: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_92945778469: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_92778006299: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_93113550640: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_92778006299: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_92945778469: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_93113550640: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_93281322810: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_92945778469: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_93113550640: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_93281322810: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_93449094980: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_92945778469: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_93784639320: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_93281322810: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_93784639320: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_93952411490: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@154 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@156 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@160 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@162 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L03 No Formal enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": false, "formal_manager": false, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@154 rank=Delta direct=false player=(680,400) pos=(687,447) requested=(716,448) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@156 rank=Alpha direct=false player=(680,400) pos=(679,393) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@160 rank=Omega direct=false player=(680,400) pos=(829,399) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@162 rank=Beta direct=false player=(680,400) pos=(687,466) requested=(657,455) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@154 rank=Delta direct=false player=(680,400) pos=(707,345) requested=(677,340) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@156 rank=Alpha direct=false player=(680,400) pos=(679,398) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@160 rank=Omega direct=false player=(680,400) pos=(829,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@162 rank=Beta direct=false player=(680,400) pos=(627,368) requested=(650,348) dist_req_to_player=60 branch=beta_orbit
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@150 rank=Omega direct=false player=(680,400) pos=(725,531) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@154 rank=Delta direct=false player=(680,400) pos=(649,453) requested=(679,460) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@156 rank=Alpha direct=false player=(680,400) pos=(681,401) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@162 rank=Beta direct=false player=(680,400) pos=(741,390) requested=(737,419) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@150 rank=Omega direct=false player=(680,400) pos=(830,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@154 rank=Delta direct=false player=(680,400) pos=(665,340) requested=(639,356) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@156 rank=Alpha direct=false player=(680,400) pos=(681,401) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@162 rank=Beta direct=false player=(680,400) pos=(623,378) requested=(641,354) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@150 rank=Omega direct=false player=(680,400) pos=(830,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@158 rank=Omega direct=false player=(680,400) pos=(726,531) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[COMPARE PASS] L03 seed=101
+[GWO] rank_changed OpenFieldAdapter_119973873487: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_119973873487: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_120141645612: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_119973873487: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_120309417783: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_119973873487: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_120141645612: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_120309417783: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_120477189953: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_120141645612: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_120309417783: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_120477189953: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_120644962124: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_120141645612: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_120980506466: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_120477189953: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_120980506466: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_121148278526: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@208 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@210 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@214 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(530,405) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(530,405) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(530,405)
+[MVP_TRACE] @CharacterBody2D@216 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L04 No Slots enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": false, "formal_manager": false, "slots": false, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@208 rank=Delta direct=false player=(680,400) pos=(730,439) requested=(739,410) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@210 rank=Alpha direct=false player=(680,400) pos=(679,395) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@214 rank=Omega direct=false player=(680,400) pos=(548,481) requested=(552,478) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(552,478) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(552,478)
+[MVP_TRACE] @CharacterBody2D@216 rank=Beta direct=false player=(680,400) pos=(652,456) requested=(631,435) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@208 rank=Delta direct=false player=(680,400) pos=(653,356) requested=(628,370) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@210 rank=Alpha direct=false player=(680,400) pos=(681,405) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@214 rank=Omega direct=false player=(680,400) pos=(557,497) requested=(562,493) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(562,493) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(562,493)
+[MVP_TRACE] @CharacterBody2D@216 rank=Beta direct=false player=(680,400) pos=(657,338) requested=(689,341) dist_req_to_player=60 branch=beta_orbit
+[GWO] rank_changed OpenFieldAdapter_120477189953: Delta -> Beta
+[GWO] rank_changed OpenFieldAdapter_121148278526: Beta -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@206 rank=Omega direct=false player=(680,400) pos=(528,386) requested=(531,387) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(531,387) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(531,387)
+[MVP_TRACE] @CharacterBody2D@208 rank=Beta direct=false player=(680,400) pos=(676,461) requested=(648,451) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@210 rank=Alpha direct=false player=(680,400) pos=(677,394) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@216 rank=Delta direct=false player=(680,400) pos=(740,423) requested=(739,392) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@206 rank=Omega direct=false player=(680,400) pos=(529,379) requested=(531,379) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(531,379) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(531,379)
+[MVP_TRACE] @CharacterBody2D@208 rank=Beta direct=false player=(680,400) pos=(689,339) requested=(716,352) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@210 rank=Alpha direct=false player=(680,400) pos=(684,404) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@216 rank=Delta direct=false player=(680,400) pos=(619,413) requested=(635,439) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@206 rank=Omega direct=false player=(680,400) pos=(529,373) requested=(532,374) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(532,374) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(532,374)
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@212 rank=Omega direct=false player=(680,400) pos=(532,437) requested=(535,437) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(535,437) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(535,437)
+[COMPARE PASS] L04 seed=101
+[GWO] rank_changed OpenFieldAdapter_147136186153: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_147136186153: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_147303958266: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_147136186153: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_147471730471: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_147136186153: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_147303958266: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_147471730471: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_147639502666: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_147303958266: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_147471730471: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_147639502666: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_147807274838: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_147303958266: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_148142819071: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_147639502666: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_148142819071: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_148310591220: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@262 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@264 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@268 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@270 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L01 Full GWO enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": true, "formal_manager": true, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@262 rank=Delta direct=false player=(680,400) pos=(693,450) requested=(721,444) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@264 rank=Alpha direct=false player=(680,400) pos=(680,395) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@268 rank=Omega direct=false player=(680,400) pos=(779,393) requested=(798,418) dist_req_to_player=119 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(765,436) age=0.2 weight=0.50 blended=true chosen=(798,418)
+[MVP_TRACE] @CharacterBody2D@270 rank=Beta direct=false player=(680,400) pos=(683,466) requested=(654,454) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@262 rank=Delta direct=false player=(680,400) pos=(688,345) requested=(659,344) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@264 rank=Alpha direct=false player=(680,400) pos=(687,400) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@268 rank=Omega direct=false player=(680,400) pos=(743,352) requested=(738,354) dist_req_to_player=74 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(645,307) age=0.4 weight=0.50 blended=true chosen=(738,354)
+[MVP_TRACE] @CharacterBody2D@270 rank=Beta direct=false player=(680,400) pos=(669,343) requested=(699,343) dist_req_to_player=60 branch=beta_orbit
+[GWO] rank_changed OpenFieldAdapter_147639502666: Delta -> Beta
+[GWO] rank_changed OpenFieldAdapter_148310591220: Beta -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@266 rank=Omega direct=false player=(680,400) pos=(599,343) requested=(674,385) dist_req_to_player=16 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(518,370) age=0.2 weight=0.50 blended=true chosen=(674,385)
+[MVP_TRACE] @CharacterBody2D@262 rank=Beta direct=false player=(680,400) pos=(697,353) requested=(725,360) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@264 rank=Alpha direct=false player=(680,400) pos=(676,404) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@270 rank=Delta direct=false player=(680,400) pos=(707,337) requested=(674,340) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@266 rank=Omega direct=false player=(680,400) pos=(762,441) requested=(756,436) dist_req_to_player=84 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(682,472) age=0.4 weight=0.50 blended=true chosen=(756,436)
+[MVP_TRACE] @CharacterBody2D@262 rank=Beta direct=false player=(680,400) pos=(658,452) requested=(633,437) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@264 rank=Alpha direct=false player=(680,400) pos=(682,400) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@270 rank=Delta direct=false player=(680,400) pos=(640,453) requested=(672,459) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@266 rank=Omega direct=false player=(680,400) pos=(741,346) requested=(671,292) dist_req_to_player=109 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(512,184) age=0.1 weight=0.50 blended=true chosen=(671,292)
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] Enemy rank=Omega direct=false player=(680,400) pos=(649,315) requested=(661,413) dist_req_to_player=23 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(492,425) age=0.4 weight=0.50 blended=true chosen=(661,413)
+[COMPARE PASS] L01 seed=102
+[GWO] rank_changed OpenFieldAdapter_174432716589: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_174432716589: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_174600488760: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_174432716589: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_174768260930: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_174432716589: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_174600488760: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_174768260930: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_174936033066: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_174600488760: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_174768260930: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_174936033066: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_175103805285: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_174600488760: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_175439349510: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_174936033066: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_175439349510: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_175607121416: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@316 rank=Delta direct=true player=(680,400) pos=(110,390) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@318 rank=Alpha direct=true player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@322 rank=Omega direct=true player=(680,400) pos=(110,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@324 rank=Beta direct=true player=(680,400) pos=(150,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_INIT] PASS preset=L02 Direct enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "DIRECT", "formal_host": true, "formal_manager": true, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@316 rank=Delta direct=true player=(680,400) pos=(674,401) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@318 rank=Alpha direct=true player=(680,400) pos=(689,417) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@322 rank=Omega direct=true player=(680,400) pos=(677,383) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@324 rank=Beta direct=true player=(680,400) pos=(692,399) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@316 rank=Delta direct=true player=(680,400) pos=(672,403) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@318 rank=Alpha direct=true player=(680,400) pos=(698,419) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@322 rank=Omega direct=true player=(680,400) pos=(681,387) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@324 rank=Beta direct=true player=(680,400) pos=(690,402) requested=(680,400) dist_req_to_player=0 branch=direct
+[GWO] rank_changed OpenFieldAdapter_174936033066: Delta -> Alpha
+[GWO] rank_changed OpenFieldAdapter_175103805285: Alpha -> Omega
+[GWO] rank_changed OpenFieldAdapter_175439349510: Omega -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@314 rank=Omega direct=true player=(680,400) pos=(680,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@316 rank=Alpha direct=true player=(680,400) pos=(671,408) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@322 rank=Delta direct=true player=(680,400) pos=(680,392) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@324 rank=Beta direct=true player=(680,400) pos=(689,408) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@314 rank=Omega direct=true player=(680,400) pos=(681,425) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@316 rank=Alpha direct=true player=(680,400) pos=(671,411) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@322 rank=Delta direct=true player=(680,400) pos=(680,395) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@324 rank=Beta direct=true player=(680,400) pos=(689,410) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@314 rank=Omega direct=true player=(680,400) pos=(680,426) requested=(680,400) dist_req_to_player=0 branch=direct
+[GWO] rank_changed OpenFieldAdapter_174936033066: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_175439349510: Delta -> Alpha
+[GWO] rank_changed OpenFieldAdapter_175607121416: Beta -> Delta
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] Enemy rank=Omega direct=true player=(680,400) pos=(664,386) requested=(680,400) dist_req_to_player=0 branch=direct
+[COMPARE PASS] L02 seed=102
+[GWO] rank_changed OpenFieldAdapter_201695692595: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_201695692595: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_201863464765: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_201695692595: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_202031236937: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_201695692595: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_201863464765: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_202031236937: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_202199009053: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_201863464765: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_202031236937: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_202199009053: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_202366781279: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_201863464765: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_202702325628: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_202199009053: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_202702325628: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_202870097760: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@370 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@372 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@376 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@378 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L03 No Formal enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": false, "formal_manager": false, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@370 rank=Delta direct=false player=(680,400) pos=(687,447) requested=(716,448) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@372 rank=Alpha direct=false player=(680,400) pos=(679,393) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@376 rank=Omega direct=false player=(680,400) pos=(829,399) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@378 rank=Beta direct=false player=(680,400) pos=(687,466) requested=(657,455) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@370 rank=Delta direct=false player=(680,400) pos=(707,345) requested=(677,340) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@372 rank=Alpha direct=false player=(680,400) pos=(679,398) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@376 rank=Omega direct=false player=(680,400) pos=(829,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@378 rank=Beta direct=false player=(680,400) pos=(627,368) requested=(650,348) dist_req_to_player=60 branch=beta_orbit
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@366 rank=Omega direct=false player=(680,400) pos=(725,531) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@370 rank=Delta direct=false player=(680,400) pos=(649,453) requested=(679,460) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@372 rank=Alpha direct=false player=(680,400) pos=(681,401) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@378 rank=Beta direct=false player=(680,400) pos=(741,390) requested=(737,419) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@366 rank=Omega direct=false player=(680,400) pos=(830,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@370 rank=Delta direct=false player=(680,400) pos=(665,340) requested=(639,356) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@372 rank=Alpha direct=false player=(680,400) pos=(681,401) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@378 rank=Beta direct=false player=(680,400) pos=(623,378) requested=(641,354) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@366 rank=Omega direct=false player=(680,400) pos=(830,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@374 rank=Omega direct=false player=(680,400) pos=(726,531) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[COMPARE PASS] L03 seed=102
+[GWO] rank_changed OpenFieldAdapter_229092886332: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_229092886332: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_229260658502: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_229092886332: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_229428430673: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_229092886332: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_229260658502: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_229428430673: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_229596202739: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_229260658502: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_229428430673: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_229596202739: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_229763974910: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_229260658502: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_230099519353: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_229596202739: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_230099519353: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_230267291471: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@424 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@426 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@430 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(530,405) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(530,405) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(530,405)
+[MVP_TRACE] @CharacterBody2D@432 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L04 No Slots enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": false, "formal_manager": false, "slots": false, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@424 rank=Delta direct=false player=(680,400) pos=(739,419) requested=(739,389) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@426 rank=Alpha direct=false player=(680,400) pos=(680,399) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@430 rank=Omega direct=false player=(680,400) pos=(553,487) requested=(556,485) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(556,485) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(556,485)
+[MVP_TRACE] @CharacterBody2D@432 rank=Beta direct=false player=(680,400) pos=(638,446) requested=(623,420) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@424 rank=Delta direct=false player=(680,400) pos=(619,379) requested=(621,410) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@426 rank=Alpha direct=false player=(680,400) pos=(682,403) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@430 rank=Omega direct=false player=(680,400) pos=(557,498) requested=(563,494) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(563,494) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(563,494)
+[MVP_TRACE] @CharacterBody2D@432 rank=Beta direct=false player=(680,400) pos=(693,340) requested=(719,355) dist_req_to_player=60 branch=beta_orbit
+[GWO] rank_changed OpenFieldAdapter_229596202739: Delta -> Beta
+[GWO] rank_changed OpenFieldAdapter_230267291471: Beta -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@428 rank=Omega direct=false player=(680,400) pos=(536,444) requested=(536,444) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(536,444) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(536,444)
+[MVP_TRACE] @CharacterBody2D@424 rank=Beta direct=false player=(680,400) pos=(732,433) requested=(709,452) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@426 rank=Alpha direct=false player=(680,400) pos=(679,399) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@432 rank=Delta direct=false player=(680,400) pos=(699,459) requested=(724,441) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@428 rank=Omega direct=false player=(680,400) pos=(532,439) requested=(535,438) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(535,438) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(535,438)
+[MVP_TRACE] @CharacterBody2D@424 rank=Beta direct=false player=(680,400) pos=(634,365) requested=(656,345) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@426 rank=Alpha direct=false player=(680,400) pos=(684,403) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@432 rank=Delta direct=false player=(680,400) pos=(644,350) requested=(626,374) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@428 rank=Omega direct=false player=(680,400) pos=(531,435) requested=(534,434) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(534,434) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(534,434)
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[COMPARE PASS] L04 seed=102
+[GWO] rank_changed OpenFieldAdapter_256221644610: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_256221644610: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_256389416784: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_256221644610: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_256557188955: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_256221644610: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_256389416784: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_256557188955: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_256724961140: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_256389416784: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_256557188955: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_256724961140: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_256892733308: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_256389416784: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_257228277537: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_256724961140: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_257228277537: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_257396049635: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@478 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@480 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@484 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@486 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L01 Full GWO enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": true, "formal_manager": true, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@478 rank=Delta direct=false player=(680,400) pos=(679,464) requested=(708,453) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@480 rank=Alpha direct=false player=(680,400) pos=(681,398) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@484 rank=Omega direct=false player=(680,400) pos=(716,336) requested=(806,416) dist_req_to_player=127 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(783,432) age=0.2 weight=0.50 blended=true chosen=(806,416)
+[MVP_TRACE] @CharacterBody2D@486 rank=Beta direct=false player=(680,400) pos=(642,444) requested=(624,421) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@478 rank=Delta direct=false player=(680,400) pos=(706,334) requested=(672,341) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@480 rank=Alpha direct=false player=(680,400) pos=(675,400) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@484 rank=Omega direct=false player=(680,400) pos=(750,398) requested=(649,472) dist_req_to_player=78 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(469,543) age=0.4 weight=0.50 blended=true chosen=(649,472)
+[MVP_TRACE] @CharacterBody2D@486 rank=Beta direct=false player=(680,400) pos=(706,353) requested=(730,367) dist_req_to_player=60 branch=beta_orbit
+[GWO] rank_changed OpenFieldAdapter_256389416784: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_256724961140: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_257396049635: Beta -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@474 rank=Beta direct=false player=(680,400) pos=(629,430) requested=(620,402) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@476 rank=Omega direct=false player=(680,400) pos=(635,448) requested=(653,407) dist_req_to_player=28 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(477,414) age=0.2 weight=0.50 blended=true chosen=(653,407)
+[MVP_TRACE] @CharacterBody2D@480 rank=Alpha direct=false player=(680,400) pos=(672,393) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@486 rank=Delta direct=false player=(680,400) pos=(648,453) requested=(677,460) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@474 rank=Beta direct=false player=(680,400) pos=(664,339) requested=(694,342) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@476 rank=Omega direct=false player=(680,400) pos=(817,428) requested=(850,423) dist_req_to_player=171 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(869,446) age=0.4 weight=0.50 blended=true chosen=(850,423)
+[MVP_TRACE] @CharacterBody2D@480 rank=Alpha direct=false player=(680,400) pos=(679,400) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@486 rank=Delta direct=false player=(680,400) pos=(743,394) requested=(729,366) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@474 rank=Beta direct=false player=(680,400) pos=(726,436) requested=(704,455) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@476 rank=Omega direct=false player=(680,400) pos=(739,381) requested=(791,358) dist_req_to_player=119 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(752,315) age=0.1 weight=0.50 blended=true chosen=(791,358)
+[GWO] rank_changed OpenFieldAdapter_256389416784: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_257396049635: Delta -> Beta
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[COMPARE PASS] L01 seed=103
+[GWO] rank_changed OpenFieldAdapter_283501397833: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_283501397833: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_283669169894: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_283501397833: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_283836942179: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_283501397833: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_283669169894: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_283836942179: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_284004714268: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_283669169894: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_283836942179: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_284004714268: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_284172486152: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_283669169894: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_284508030791: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_284004714268: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_284508030791: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_284675802980: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@532 rank=Delta direct=true player=(680,400) pos=(110,390) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@534 rank=Alpha direct=true player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@538 rank=Omega direct=true player=(680,400) pos=(110,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@540 rank=Beta direct=true player=(680,400) pos=(150,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_INIT] PASS preset=L02 Direct enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "DIRECT", "formal_host": true, "formal_manager": true, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@532 rank=Delta direct=true player=(680,400) pos=(674,401) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@534 rank=Alpha direct=true player=(680,400) pos=(689,417) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@538 rank=Omega direct=true player=(680,400) pos=(677,383) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@540 rank=Beta direct=true player=(680,400) pos=(692,399) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@532 rank=Delta direct=true player=(680,400) pos=(672,403) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@534 rank=Alpha direct=true player=(680,400) pos=(698,419) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@538 rank=Omega direct=true player=(680,400) pos=(681,387) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@540 rank=Beta direct=true player=(680,400) pos=(690,402) requested=(680,400) dist_req_to_player=0 branch=direct
+[GWO] rank_changed OpenFieldAdapter_284004714268: Delta -> Alpha
+[GWO] rank_changed OpenFieldAdapter_284172486152: Alpha -> Omega
+[GWO] rank_changed OpenFieldAdapter_284508030791: Omega -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@530 rank=Omega direct=true player=(680,400) pos=(680,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@532 rank=Alpha direct=true player=(680,400) pos=(671,408) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@538 rank=Delta direct=true player=(680,400) pos=(680,392) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@540 rank=Beta direct=true player=(680,400) pos=(689,408) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@530 rank=Omega direct=true player=(680,400) pos=(681,425) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@532 rank=Alpha direct=true player=(680,400) pos=(671,411) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@538 rank=Delta direct=true player=(680,400) pos=(680,395) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@540 rank=Beta direct=true player=(680,400) pos=(689,410) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@530 rank=Omega direct=true player=(680,400) pos=(680,426) requested=(680,400) dist_req_to_player=0 branch=direct
+[GWO] rank_changed OpenFieldAdapter_284004714268: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_284508030791: Delta -> Alpha
+[GWO] rank_changed OpenFieldAdapter_284675802980: Beta -> Delta
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] Enemy rank=Omega direct=true player=(680,400) pos=(664,386) requested=(680,400) dist_req_to_player=0 branch=direct
+[COMPARE PASS] L02 seed=103
+[GWO] rank_changed OpenFieldAdapter_310764373840: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_310764373840: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_310932146011: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_310764373840: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_311099918196: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_310764373840: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_310932146011: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_311099918196: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_311267690364: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_310932146011: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_311099918196: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_311267690364: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_311435462386: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_310932146011: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_311771006691: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_311267690364: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_311771006691: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_311938778912: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@586 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@588 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@592 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@594 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L03 No Formal enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": false, "formal_manager": false, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@586 rank=Delta direct=false player=(680,400) pos=(687,447) requested=(716,448) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@588 rank=Alpha direct=false player=(680,400) pos=(679,393) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@592 rank=Omega direct=false player=(680,400) pos=(829,399) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@594 rank=Beta direct=false player=(680,400) pos=(687,466) requested=(657,455) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@586 rank=Delta direct=false player=(680,400) pos=(707,345) requested=(677,340) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@588 rank=Alpha direct=false player=(680,400) pos=(679,398) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@592 rank=Omega direct=false player=(680,400) pos=(829,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@594 rank=Beta direct=false player=(680,400) pos=(627,368) requested=(650,348) dist_req_to_player=60 branch=beta_orbit
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@582 rank=Omega direct=false player=(680,400) pos=(725,531) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@586 rank=Delta direct=false player=(680,400) pos=(649,453) requested=(679,460) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@588 rank=Alpha direct=false player=(680,400) pos=(681,401) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@594 rank=Beta direct=false player=(680,400) pos=(741,390) requested=(737,419) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@582 rank=Omega direct=false player=(680,400) pos=(830,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@586 rank=Delta direct=false player=(680,400) pos=(665,340) requested=(639,356) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@588 rank=Alpha direct=false player=(680,400) pos=(681,401) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@594 rank=Beta direct=false player=(680,400) pos=(623,378) requested=(641,354) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@582 rank=Omega direct=false player=(680,400) pos=(830,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@590 rank=Omega direct=false player=(680,400) pos=(726,531) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[COMPARE PASS] L03 seed=103
+[GWO] rank_changed OpenFieldAdapter_337960240879: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_337960240879: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_338128013133: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_337960240879: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_338295785222: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_337960240879: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_338128013133: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_338295785222: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_338463557430: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_338128013133: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_338295785222: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_338463557430: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_338631329677: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_338128013133: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_338966873888: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_338463557430: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_338966873888: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_339134646076: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@640 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@642 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@646 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(530,405) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(530,405) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(530,405)
+[MVP_TRACE] @CharacterBody2D@648 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L04 No Slots enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": false, "formal_manager": false, "slots": false, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@640 rank=Delta direct=false player=(680,400) pos=(730,439) requested=(739,410) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@642 rank=Alpha direct=false player=(680,400) pos=(679,395) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@646 rank=Omega direct=false player=(680,400) pos=(548,481) requested=(552,478) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(552,478) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(552,478)
+[MVP_TRACE] @CharacterBody2D@648 rank=Beta direct=false player=(680,400) pos=(652,456) requested=(631,435) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@640 rank=Delta direct=false player=(680,400) pos=(653,356) requested=(628,370) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@642 rank=Alpha direct=false player=(680,400) pos=(681,405) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@646 rank=Omega direct=false player=(680,400) pos=(557,497) requested=(562,493) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(562,493) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(562,493)
+[MVP_TRACE] @CharacterBody2D@648 rank=Beta direct=false player=(680,400) pos=(657,338) requested=(689,341) dist_req_to_player=60 branch=beta_orbit
+[GWO] rank_changed OpenFieldAdapter_338463557430: Delta -> Beta
+[GWO] rank_changed OpenFieldAdapter_339134646076: Beta -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@638 rank=Omega direct=false player=(680,400) pos=(528,386) requested=(531,387) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(531,387) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(531,387)
+[MVP_TRACE] @CharacterBody2D@640 rank=Beta direct=false player=(680,400) pos=(676,461) requested=(648,451) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@642 rank=Alpha direct=false player=(680,400) pos=(677,394) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@648 rank=Delta direct=false player=(680,400) pos=(740,423) requested=(739,392) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@638 rank=Omega direct=false player=(680,400) pos=(529,379) requested=(531,379) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(531,379) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(531,379)
+[MVP_TRACE] @CharacterBody2D@640 rank=Beta direct=false player=(680,400) pos=(689,339) requested=(716,352) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@642 rank=Alpha direct=false player=(680,400) pos=(684,404) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@648 rank=Delta direct=false player=(680,400) pos=(619,413) requested=(635,439) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@638 rank=Omega direct=false player=(680,400) pos=(529,373) requested=(532,374) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(532,374) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(532,374)
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@644 rank=Omega direct=false player=(680,400) pos=(532,437) requested=(535,437) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(535,437) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(535,437)
+[COMPARE PASS] L04 seed=103
+[GWO] rank_changed OpenFieldAdapter_365122553585: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_365122553585: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_365290325811: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_365122553585: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_365458098035: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_365122553585: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_365290325811: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_365458098035: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_365625870217: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_365290325811: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_365458098035: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_365625870217: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_365793642358: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_365290325811: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_366129186657: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_365625870217: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_366129186657: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_366296958679: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@694 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@696 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@700 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@702 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L01 Full GWO enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": true, "formal_manager": true, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@694 rank=Delta direct=false player=(680,400) pos=(687,462) requested=(714,449) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@696 rank=Alpha direct=false player=(680,400) pos=(682,401) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@700 rank=Omega direct=false player=(680,400) pos=(760,383) requested=(801,414) dist_req_to_player=122 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(772,428) age=0.2 weight=0.50 blended=true chosen=(801,414)
+[MVP_TRACE] @CharacterBody2D@702 rank=Beta direct=false player=(680,400) pos=(653,447) requested=(629,431) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@694 rank=Delta direct=false player=(680,400) pos=(735,366) requested=(710,348) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@696 rank=Alpha direct=false player=(680,400) pos=(667,405) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@700 rank=Omega direct=false player=(680,400) pos=(715,378) requested=(715,380) dist_req_to_player=40 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(600,360) age=0.4 weight=0.50 blended=true chosen=(715,380)
+[MVP_TRACE] @CharacterBody2D@702 rank=Beta direct=false player=(680,400) pos=(665,341) requested=(695,342) dist_req_to_player=60 branch=beta_orbit
+[GWO] rank_changed OpenFieldAdapter_365458098035: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_365625870217: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_366296958679: Beta -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@692 rank=Beta direct=false player=(680,400) pos=(629,406) requested=(624,378) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@694 rank=Omega direct=false player=(680,400) pos=(740,408) requested=(701,395) dist_req_to_player=22 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(573,390) age=0.1 weight=0.50 blended=true chosen=(701,395)
+[MVP_TRACE] @CharacterBody2D@696 rank=Alpha direct=false player=(680,400) pos=(691,400) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@702 rank=Delta direct=false player=(680,400) pos=(702,458) requested=(725,439) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@692 rank=Beta direct=false player=(680,400) pos=(695,352) requested=(723,358) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@694 rank=Omega direct=false player=(680,400) pos=(685,373) requested=(688,380) dist_req_to_player=21 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(547,360) age=0.3 weight=0.50 blended=true chosen=(688,380)
+[MVP_TRACE] @CharacterBody2D@696 rank=Alpha direct=false player=(680,400) pos=(680,401) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@702 rank=Delta direct=false player=(680,400) pos=(692,338) requested=(662,343) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@692 rank=Beta direct=false player=(680,400) pos=(676,346) requested=(705,345) dist_req_to_player=60 branch=beta_orbit
+[GWO] rank_changed OpenFieldAdapter_365122553585: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_365458098035: Beta -> Omega
+[GWO] rank_changed OpenFieldAdapter_366129186657: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_366296958679: Delta -> Omega
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] Enemy rank=Beta direct=false player=(680,400) pos=(703,437) requested=(683,460) dist_req_to_player=60 branch=beta_orbit
+[COMPARE PASS] L01 seed=104
+[GWO] rank_changed OpenFieldAdapter_392351975133: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_392351975133: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_392519747290: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_392351975133: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_392687519600: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_392351975133: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_392519747290: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_392687519600: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_392855291686: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_392519747290: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_392687519600: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_392855291686: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_393023063857: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_392519747290: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_393358608203: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_392855291686: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_393358608203: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_393526380382: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@748 rank=Delta direct=true player=(680,400) pos=(110,390) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@750 rank=Alpha direct=true player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@754 rank=Omega direct=true player=(680,400) pos=(110,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@756 rank=Beta direct=true player=(680,400) pos=(150,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_INIT] PASS preset=L02 Direct enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "DIRECT", "formal_host": true, "formal_manager": true, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@748 rank=Delta direct=true player=(680,400) pos=(674,401) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@750 rank=Alpha direct=true player=(680,400) pos=(689,417) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@754 rank=Omega direct=true player=(680,400) pos=(677,383) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@756 rank=Beta direct=true player=(680,400) pos=(692,399) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@748 rank=Delta direct=true player=(680,400) pos=(672,403) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@750 rank=Alpha direct=true player=(680,400) pos=(698,419) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@754 rank=Omega direct=true player=(680,400) pos=(681,387) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@756 rank=Beta direct=true player=(680,400) pos=(690,402) requested=(680,400) dist_req_to_player=0 branch=direct
+[GWO] rank_changed OpenFieldAdapter_392855291686: Delta -> Alpha
+[GWO] rank_changed OpenFieldAdapter_393023063857: Alpha -> Omega
+[GWO] rank_changed OpenFieldAdapter_393358608203: Omega -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@746 rank=Omega direct=true player=(680,400) pos=(680,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@748 rank=Alpha direct=true player=(680,400) pos=(671,408) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@754 rank=Delta direct=true player=(680,400) pos=(680,392) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@756 rank=Beta direct=true player=(680,400) pos=(689,408) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@746 rank=Omega direct=true player=(680,400) pos=(681,425) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@748 rank=Alpha direct=true player=(680,400) pos=(671,411) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@754 rank=Delta direct=true player=(680,400) pos=(680,395) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@756 rank=Beta direct=true player=(680,400) pos=(689,410) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@746 rank=Omega direct=true player=(680,400) pos=(680,426) requested=(680,400) dist_req_to_player=0 branch=direct
+[GWO] rank_changed OpenFieldAdapter_392855291686: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_393358608203: Delta -> Alpha
+[GWO] rank_changed OpenFieldAdapter_393526380382: Beta -> Delta
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] Enemy rank=Omega direct=true player=(680,400) pos=(664,386) requested=(680,400) dist_req_to_player=0 branch=direct
+[COMPARE PASS] L02 seed=104
+[GWO] rank_changed OpenFieldAdapter_419614951174: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_419614951174: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_419782723382: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_419614951174: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_419950495629: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_419614951174: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_419782723382: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_419950495629: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_420118267619: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_419782723382: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_419950495629: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_420118267619: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_420286039853: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_419782723382: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_420621584092: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_420118267619: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_420621584092: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_420789356029: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@802 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@804 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@808 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@810 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L03 No Formal enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": false, "formal_manager": false, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@802 rank=Delta direct=false player=(680,400) pos=(687,447) requested=(716,448) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@804 rank=Alpha direct=false player=(680,400) pos=(679,393) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@808 rank=Omega direct=false player=(680,400) pos=(829,399) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@810 rank=Beta direct=false player=(680,400) pos=(687,466) requested=(657,455) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@802 rank=Delta direct=false player=(680,400) pos=(707,345) requested=(677,340) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@804 rank=Alpha direct=false player=(680,400) pos=(679,398) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@808 rank=Omega direct=false player=(680,400) pos=(829,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@810 rank=Beta direct=false player=(680,400) pos=(627,368) requested=(650,348) dist_req_to_player=60 branch=beta_orbit
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@798 rank=Omega direct=false player=(680,400) pos=(725,531) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@802 rank=Delta direct=false player=(680,400) pos=(649,453) requested=(679,460) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@804 rank=Alpha direct=false player=(680,400) pos=(681,401) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@810 rank=Beta direct=false player=(680,400) pos=(741,390) requested=(737,419) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@798 rank=Omega direct=false player=(680,400) pos=(830,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@802 rank=Delta direct=false player=(680,400) pos=(665,340) requested=(639,356) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@804 rank=Alpha direct=false player=(680,400) pos=(681,401) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@810 rank=Beta direct=false player=(680,400) pos=(623,378) requested=(641,354) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@798 rank=Omega direct=false player=(680,400) pos=(830,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@806 rank=Omega direct=false player=(680,400) pos=(726,531) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[COMPARE PASS] L03 seed=104
+[GWO] rank_changed OpenFieldAdapter_446810818103: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_446810818103: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_446978590486: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_446810818103: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_447146362687: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_446810818103: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_446978590486: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_447146362687: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_447314134901: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_446978590486: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_447146362687: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_447314134901: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_447481907041: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_446978590486: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_447817451005: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_447314134901: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_447817451005: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_447985223512: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@856 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@858 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@862 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(530,405) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(530,405) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(530,405)
+[MVP_TRACE] @CharacterBody2D@864 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L04 No Slots enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": false, "formal_manager": false, "slots": false, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@856 rank=Delta direct=false player=(680,400) pos=(730,439) requested=(739,410) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@858 rank=Alpha direct=false player=(680,400) pos=(679,395) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@862 rank=Omega direct=false player=(680,400) pos=(548,481) requested=(552,478) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(552,478) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(552,478)
+[MVP_TRACE] @CharacterBody2D@864 rank=Beta direct=false player=(680,400) pos=(652,456) requested=(631,435) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@856 rank=Delta direct=false player=(680,400) pos=(653,356) requested=(628,370) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@858 rank=Alpha direct=false player=(680,400) pos=(681,405) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@862 rank=Omega direct=false player=(680,400) pos=(557,497) requested=(562,493) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(562,493) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(562,493)
+[MVP_TRACE] @CharacterBody2D@864 rank=Beta direct=false player=(680,400) pos=(657,338) requested=(689,341) dist_req_to_player=60 branch=beta_orbit
+[GWO] rank_changed OpenFieldAdapter_447314134901: Delta -> Beta
+[GWO] rank_changed OpenFieldAdapter_447985223512: Beta -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@854 rank=Omega direct=false player=(680,400) pos=(528,386) requested=(531,387) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(531,387) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(531,387)
+[MVP_TRACE] @CharacterBody2D@856 rank=Beta direct=false player=(680,400) pos=(676,461) requested=(648,451) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@858 rank=Alpha direct=false player=(680,400) pos=(677,394) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@864 rank=Delta direct=false player=(680,400) pos=(740,423) requested=(739,392) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@854 rank=Omega direct=false player=(680,400) pos=(529,379) requested=(531,379) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(531,379) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(531,379)
+[MVP_TRACE] @CharacterBody2D@856 rank=Beta direct=false player=(680,400) pos=(689,339) requested=(716,352) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@858 rank=Alpha direct=false player=(680,400) pos=(684,404) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@864 rank=Delta direct=false player=(680,400) pos=(619,413) requested=(635,439) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@854 rank=Omega direct=false player=(680,400) pos=(529,373) requested=(532,374) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(532,374) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(532,374)
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@860 rank=Omega direct=false player=(680,400) pos=(532,437) requested=(535,437) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(535,437) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(535,437)
+[COMPARE PASS] L04 seed=104
+[GWO] rank_changed OpenFieldAdapter_473973130994: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_473973130994: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_474140903189: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_473973130994: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_474308675424: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_473973130994: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_474140903189: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_474308675424: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_474476447645: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_474140903189: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_474308675424: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_474476447645: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_474644219677: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_474140903189: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_474979764059: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_474476447645: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_474979764059: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_475147536127: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@910 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@912 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@916 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@918 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L01 Full GWO enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": true, "formal_manager": true, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@910 rank=Delta direct=false player=(680,400) pos=(676,454) requested=(705,455) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@912 rank=Alpha direct=false player=(680,400) pos=(677,394) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@916 rank=Omega direct=false player=(680,400) pos=(787,361) requested=(789,362) dist_req_to_player=116 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(749,324) age=0.2 weight=0.50 blended=true chosen=(789,362)
+[MVP_TRACE] @CharacterBody2D@918 rank=Beta direct=false player=(680,400) pos=(693,461) requested=(662,457) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@910 rank=Delta direct=false player=(680,400) pos=(675,456) requested=(704,455) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@912 rank=Alpha direct=false player=(680,400) pos=(669,402) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@916 rank=Omega direct=false player=(680,400) pos=(693,417) requested=(672,406) dist_req_to_player=10 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(513,413) age=0.4 weight=0.50 blended=true chosen=(672,406)
+[MVP_TRACE] @CharacterBody2D@918 rank=Beta direct=false player=(680,400) pos=(692,462) requested=(661,457) dist_req_to_player=60 branch=beta_orbit
+[GWO] rank_changed OpenFieldAdapter_474811991828: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_475147536127: Beta -> Omega
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@914 rank=Beta direct=false player=(680,400) pos=(680,353) requested=(709,348) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@910 rank=Delta direct=false player=(680,400) pos=(617,393) requested=(625,423) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@912 rank=Alpha direct=false player=(680,400) pos=(681,402) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@918 rank=Omega direct=false player=(680,400) pos=(738,412) requested=(775,416) dist_req_to_player=96 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(719,431) age=0.1 weight=0.50 blended=true chosen=(775,416)
+[MVP_TRACE] @CharacterBody2D@914 rank=Beta direct=false player=(680,400) pos=(707,452) requested=(678,460) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@910 rank=Delta direct=false player=(680,400) pos=(719,447) requested=(736,422) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@912 rank=Alpha direct=false player=(680,400) pos=(681,400) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@918 rank=Omega direct=false player=(680,400) pos=(771,385) requested=(686,414) dist_req_to_player=16 branch=omega | F3formal=true F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=(542,429) age=0.3 weight=0.50 blended=true chosen=(686,414)
+[MVP_TRACE] @CharacterBody2D@914 rank=Beta direct=false player=(680,400) pos=(733,431) requested=(711,451) dist_req_to_player=60 branch=beta_orbit
+[GWO] rank_changed OpenFieldAdapter_474140903189: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_474476447645: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_474811991828: Beta -> Omega
+[GWO] rank_changed OpenFieldAdapter_475147536127: Omega -> Beta
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@906 rank=Delta direct=false player=(680,400) pos=(660,357) requested=(632,364) dist_req_to_player=60 branch=delta_orbit
+[COMPARE PASS] L01 seed=105
+[GWO] rank_changed OpenFieldAdapter_501219329933: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_501219329933: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_501387101902: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_501219329933: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_501554874158: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_501219329933: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_501387101902: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_501554874158: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_501722646370: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_501387101902: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_501554874158: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_501722646370: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_501890418416: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_501387101902: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_502225962822: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_501722646370: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_502225962822: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_502393734972: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@964 rank=Delta direct=true player=(680,400) pos=(110,390) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@966 rank=Alpha direct=true player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@970 rank=Omega direct=true player=(680,400) pos=(110,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@972 rank=Beta direct=true player=(680,400) pos=(150,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_INIT] PASS preset=L02 Direct enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "DIRECT", "formal_host": true, "formal_manager": true, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@964 rank=Delta direct=true player=(680,400) pos=(674,401) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@966 rank=Alpha direct=true player=(680,400) pos=(689,417) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@970 rank=Omega direct=true player=(680,400) pos=(677,383) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@972 rank=Beta direct=true player=(680,400) pos=(692,399) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@964 rank=Delta direct=true player=(680,400) pos=(672,403) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@966 rank=Alpha direct=true player=(680,400) pos=(698,419) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@970 rank=Omega direct=true player=(680,400) pos=(681,387) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@972 rank=Beta direct=true player=(680,400) pos=(690,402) requested=(680,400) dist_req_to_player=0 branch=direct
+[GWO] rank_changed OpenFieldAdapter_501722646370: Delta -> Alpha
+[GWO] rank_changed OpenFieldAdapter_501890418416: Alpha -> Omega
+[GWO] rank_changed OpenFieldAdapter_502225962822: Omega -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@962 rank=Omega direct=true player=(680,400) pos=(680,420) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@964 rank=Alpha direct=true player=(680,400) pos=(671,408) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@970 rank=Delta direct=true player=(680,400) pos=(680,392) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@972 rank=Beta direct=true player=(680,400) pos=(689,408) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@962 rank=Omega direct=true player=(680,400) pos=(681,425) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@964 rank=Alpha direct=true player=(680,400) pos=(671,411) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@970 rank=Delta direct=true player=(680,400) pos=(680,395) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@972 rank=Beta direct=true player=(680,400) pos=(689,410) requested=(680,400) dist_req_to_player=0 branch=direct
+[MVP_TRACE] @CharacterBody2D@962 rank=Omega direct=true player=(680,400) pos=(680,426) requested=(680,400) dist_req_to_player=0 branch=direct
+[GWO] rank_changed OpenFieldAdapter_501722646370: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_502225962822: Delta -> Alpha
+[GWO] rank_changed OpenFieldAdapter_502393734972: Beta -> Delta
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] Enemy rank=Omega direct=true player=(680,400) pos=(664,386) requested=(680,400) dist_req_to_player=0 branch=direct
+[COMPARE PASS] L02 seed=105
+[GWO] rank_changed OpenFieldAdapter_528482305745: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_528482305745: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_528650078069: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_528482305745: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_528817850209: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_528482305745: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_528650078069: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_528817850209: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_528985622236: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_528650078069: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_528817850209: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_528985622236: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_529153394508: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_528650078069: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_529488938545: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_528985622236: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_529488938545: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_529656710877: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@1018 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@1020 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@1024 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@1026 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L03 No Formal enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": false, "formal_manager": false, "slots": true, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@1018 rank=Delta direct=false player=(680,400) pos=(687,447) requested=(716,448) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@1020 rank=Alpha direct=false player=(680,400) pos=(679,393) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@1024 rank=Omega direct=false player=(680,400) pos=(829,399) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@1026 rank=Beta direct=false player=(680,400) pos=(687,466) requested=(657,455) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@1018 rank=Delta direct=false player=(680,400) pos=(707,345) requested=(677,340) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@1020 rank=Alpha direct=false player=(680,400) pos=(679,398) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@1024 rank=Omega direct=false player=(680,400) pos=(829,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@1026 rank=Beta direct=false player=(680,400) pos=(627,368) requested=(650,348) dist_req_to_player=60 branch=beta_orbit
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@1014 rank=Omega direct=false player=(680,400) pos=(725,531) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@1018 rank=Delta direct=false player=(680,400) pos=(649,453) requested=(679,460) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@1020 rank=Alpha direct=false player=(680,400) pos=(681,401) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@1026 rank=Beta direct=false player=(680,400) pos=(741,390) requested=(737,419) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@1014 rank=Omega direct=false player=(680,400) pos=(830,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_TRACE] @CharacterBody2D@1018 rank=Delta direct=false player=(680,400) pos=(665,340) requested=(639,356) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@1020 rank=Alpha direct=false player=(680,400) pos=(681,401) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@1026 rank=Beta direct=false player=(680,400) pos=(623,378) requested=(641,354) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@1014 rank=Omega direct=false player=(680,400) pos=(830,400) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@1022 rank=Omega direct=false player=(680,400) pos=(726,531) requested=(830,400) dist_req_to_player=150 branch=omega | F3formal=false F4slots=true slot_mode=ring idx=0/5 radius=150 slot_target=(830,400) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(830,400)
+[COMPARE PASS] L03 seed=105
+[GWO] rank_changed OpenFieldAdapter_555678172935: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_555678172935: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_555845945234: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_555678172935: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_556013717280: Omega -> Beta
+[GWO] rank_changed OpenFieldAdapter_555678172935: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_555845945234: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_556013717280: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_556181489366: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_555845945234: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_556013717280: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_556181489366: Alpha -> Beta
+[GWO] rank_changed OpenFieldAdapter_556349261659: Omega -> Alpha
+[GWO] rank_changed OpenFieldAdapter_555845945234: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_556684805853: Omega -> Delta
+[GWO] rank_changed OpenFieldAdapter_556181489366: Beta -> Delta
+[GWO] rank_changed OpenFieldAdapter_556684805853: Delta -> Omega
+[GWO] rank_changed OpenFieldAdapter_556852578151: Omega -> Beta
+[MVP_TRACE] @CharacterBody2D@1072 rank=Delta direct=false player=(680,400) pos=(110,390) requested=(627,428) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@1074 rank=Alpha direct=false player=(680,400) pos=(150,390) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@1078 rank=Omega direct=false player=(680,400) pos=(110,420) requested=(530,405) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(530,405) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(530,405)
+[MVP_TRACE] @CharacterBody2D@1080 rank=Beta direct=false player=(680,400) pos=(150,420) requested=(626,373) dist_req_to_player=60 branch=beta_orbit
+[MVP_INIT] PASS preset=L04 No Slots enemies=8 registered=8 ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_INIT] settings={ "mode": "GWO", "formal_host": false, "formal_manager": false, "slots": false, "separation": true, "prediction": true, "labels": true, "guide_f11": true, "separation_visuals_f7": true, "move_speed": 225.0, "omega_slot_radius": 150.0, "separation_radius": 70.0, "start_delay": 0.0, "rank_interval": 10.0, "max_mob_count": 8 } spawn=ON (replenish to 8) invincible=ON navmesh(F1)=false
+[MVP_TRACE] @CharacterBody2D@1072 rank=Delta direct=false player=(680,400) pos=(730,439) requested=(739,410) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@1074 rank=Alpha direct=false player=(680,400) pos=(679,395) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@1078 rank=Omega direct=false player=(680,400) pos=(548,481) requested=(552,478) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(552,478) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(552,478)
+[MVP_TRACE] @CharacterBody2D@1080 rank=Beta direct=false player=(680,400) pos=(652,456) requested=(631,435) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@1072 rank=Delta direct=false player=(680,400) pos=(653,356) requested=(628,370) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@1074 rank=Alpha direct=false player=(680,400) pos=(681,405) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@1078 rank=Omega direct=false player=(680,400) pos=(557,497) requested=(562,493) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(562,493) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(562,493)
+[MVP_TRACE] @CharacterBody2D@1080 rank=Beta direct=false player=(680,400) pos=(657,338) requested=(689,341) dist_req_to_player=60 branch=beta_orbit
+[GWO] rank_changed OpenFieldAdapter_556181489366: Delta -> Beta
+[GWO] rank_changed OpenFieldAdapter_556852578151: Beta -> Delta
+[MVP_RANK] t=10.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@1070 rank=Omega direct=false player=(680,400) pos=(528,386) requested=(531,387) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(531,387) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(531,387)
+[MVP_TRACE] @CharacterBody2D@1072 rank=Beta direct=false player=(680,400) pos=(676,461) requested=(648,451) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@1074 rank=Alpha direct=false player=(680,400) pos=(677,394) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@1080 rank=Delta direct=false player=(680,400) pos=(740,423) requested=(739,392) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@1070 rank=Omega direct=false player=(680,400) pos=(529,379) requested=(531,379) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(531,379) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(531,379)
+[MVP_TRACE] @CharacterBody2D@1072 rank=Beta direct=false player=(680,400) pos=(689,339) requested=(716,352) dist_req_to_player=60 branch=beta_orbit
+[MVP_TRACE] @CharacterBody2D@1074 rank=Alpha direct=false player=(680,400) pos=(684,404) requested=(680,400) dist_req_to_player=0 branch=alpha
+[MVP_TRACE] @CharacterBody2D@1080 rank=Delta direct=false player=(680,400) pos=(619,413) requested=(635,439) dist_req_to_player=60 branch=delta_orbit
+[MVP_TRACE] @CharacterBody2D@1070 rank=Omega direct=false player=(680,400) pos=(529,373) requested=(532,374) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(532,374) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(532,374)
+[MVP_RANK] t=20.0 rank update ran; ranks={ "Alpha": 1, "Beta": 1, "Delta": 1, "Omega": 5 }
+[MVP_TRACE] @CharacterBody2D@1076 rank=Omega direct=false player=(680,400) pos=(532,437) requested=(535,437) dist_req_to_player=150 branch=omega | F3formal=false F4slots=false slot_mode=bearing idx=0/5 radius=150 slot_target=(535,437) formal_raw=none age=0.0 weight=0.50 blended=false chosen=(535,437)
+[COMPARE PASS] L04 seed=105

@@ -9,7 +9,7 @@
 
 ## 如何執行
 
-1. 下載私人儲存庫（須已獲授權），解壓縮後切換至同時含 project.godot、addons、examples、review_evidence 的根目錄。
+1. 下載公開儲存庫（唯讀查閱不需登入），解壓縮後切換至同時含 project.godot、addons、examples、review_evidence 的根目錄。
 2. 可先執行 `python review_evidence/verify_addons.py`；若有 DIFFERENT 或 MISSING，請比對檔案並確認版本，不要直接覆蓋原版套件。
 3. 使用 Godot 4.6 相容版本匯入根目錄 project.godot，F5 為無牆範例；若要查看有牆範例，開啟 addons/gwo_host_presets/examples/wall_arena_example.tscn，按 F6 執行。請注意根目錄視窗設定以無牆範例為主。
 4. 若要重現第 4.4 節的 headless 功能檢查，開啟終端機，將下面的 godot 替換為本機 Godot 執行檔名稱或完整路徑（Windows 可使用 Godot 的 console 版，PowerShell 下完整路徑前加 &）。已使用 Godot 4.8.stable.official.6b1d9928d 實測，其他版本請自行確認。
@@ -50,4 +50,10 @@ GWO_30_Enemies.csv：組員以 Godot 4.7.2 stable、RTX 4060 Laptop GPU、Compat
 
 報告程式 3.5 的兩個檔案位於 examples/clean_host/gwo_example_main.gd（8–16 行）及 examples/clean_host/gwo_example_player.gd（17–22 行），皆與 R6 封存來源逐位元一致。報告程式 3.6 的來源為 addons/gwo_host_presets/examples/fixed_hit_host.gd（10–25 行）。
 
-本資料僅供專題審查，不代表 L01–L04 的完整展示已完成。不要將個別自動檢查的 PASS 解讀為涵蓋所有遊戲與導航情境。
+本目錄中的 2026/12/21 資料為功能檢查與效能量測；不要將個別自動檢查的 PASS 解讀為涵蓋所有遊戲與導航情境。
+
+## L01–L04 四關量化驗證（2026/12/26）
+
+報告書第 4.3 節新增四關對照量測，請見 [L01-L04/README.md](L01-L04/README.md)。此資料夾包含原始座標、分析腳本、彙整結果、圖 4.5 的實測位置對照圖、完整測試紀錄及用於重現的獨立四關專案 ZIP。
+
+四關測試與本 repo 的 70 項功能檢查為不同驗證範圍；完整 GWO 相對 DIRECT 增加最近鄰距離，但未證明包圍角度更均勻。完整展示專案及原始紀錄另存於此目錄，根目錄 addons/ 與 project.godot 不變。
